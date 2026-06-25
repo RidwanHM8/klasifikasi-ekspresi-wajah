@@ -1,0 +1,17 @@
+{
+    "class_names": [
+        "marah",
+        "sedih",
+        "senang"
+    ],
+    "class_indices": {
+        "marah": 0,
+        "sedih": 1,
+        "senang": 2
+    },
+    "num_classes": 3,
+    "image_size": [
+        224,
+        224
+    ]
+}
